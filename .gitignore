@@ -1,0 +1,27 @@
+# Compiler files
+cache/
+out/
+
+# Generated run output (regenerated on every /validate call, not source)
+output/
+
+# Stray scratch files, not part of the shared project
+Architecture Analysis.txt
+Untitled.txt
+
+# Commonly ignored directories
+.logs/
+.ignore/
+
+# Ignores development broadcast logs
+!/broadcast
+/broadcast/*/31337/
+/broadcast/**/dry-run/
+
+# Docs
+docs/
+
+# Dotenv file
+.env
+.env.*
+!.env.example
